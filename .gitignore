@@ -1,0 +1,5 @@
+# Logs gerados pelo setup-and-run.sh
+logs/
+
+# OS
+.DS_Store
